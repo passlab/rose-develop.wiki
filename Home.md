@@ -11,6 +11,7 @@ Use this wiki as a place to save useful tips and tricks discovered during ROSE c
 # Update ROSE without PASS ompparser
 
  - [[ROSETTA]]
+ - [[Stringify]]
 
 # Integration with PASS ompparser
 
